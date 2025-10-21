@@ -6,7 +6,8 @@ from sqlalchemy.orm import sessionmaker
 # SQLALCHEMY_DATABASE_URL = "sqlite:///./blog.db"
 
 # for postgresql database 
-SQLALCHEMY_DATABASE_URL = "postgresql://postgres:yash%403375@localhost:5432/blog_web"
+SQLALCHEMY_DATABASE_URL = "postgresql://blog_web_ezr9_user:98WltS2oAc4dtIHhcYwCz9wquUhehzew@dpg-d3ridnk9c44c73anbrn0-a.oregon-postgres.render.com/blog_web_ezr9"
+
 
 
 # it is for sqlite database
